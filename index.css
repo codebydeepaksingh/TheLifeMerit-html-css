@@ -1,0 +1,728 @@
+* {
+    margin: auto;
+    padding: auto;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+.row::after {
+    content: "";
+    clear: both;
+    display: table;
+}
+
+[class*="col-"] {
+    float: left;
+    padding: 15px;
+}
+
+
+
+.container {
+    width: 75.35%;
+    padding-right: 15px;
+    padding-left: 15px;
+}
+
+body {
+    font-family: "Open Sans", sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    color: #000000;
+    height: auto;
+    width: 100%;
+
+}
+
+ul {
+    margin: 0;
+    padding: 0;
+}
+
+li {
+    list-style-type: none;
+    margin: 0;
+}
+
+a {
+    text-decoration: none !important;
+}
+
+.d-flex {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.margin {
+    margin: 0;
+}
+
+.flex-col {
+    flex-direction: column;
+}
+
+
+@media only screen and (min-width: 320px) and (max-width: 767px) {
+
+    .container {
+        width: 100%;
+        padding: 0 15px;
+    }
+
+
+
+}
+
+
+@media only screen and (min-width: 768px) and (max-width: 1024px) {
+
+    .container {
+        width: 100%;
+        padding: 0 0;
+    }
+
+
+
+}
+
+@media screen and (min-width: 1025px) {
+    .container {
+        width: 83%;
+        padding: 0 15px;
+        margin: auto;
+    }
+}
+
+
+.main-div {
+    display: flex;
+    justify-content: space-between;
+    padding: 43px 0;
+}
+
+nav ul {
+    display: flex;
+    justify-content: space-between;
+    column-gap: 40px;
+}
+
+nav ul li {
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-size: 16px;
+    color: #959595;
+    font-weight: 300;
+    line-height: 30px;
+}
+
+.home {
+    color: #fa7783;
+    font-weight: 600;
+}
+
+.sign-up {
+    background-color: #6d8e71;
+    padding: 8px 27px;
+    border-radius: 56px;
+}
+
+.sign-up a {
+    color: #fff;
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-size: 18px;
+    line-height: 26px;
+}
+
+.banner {
+    padding: 50px 0 136px 0;
+}
+
+.banner-left {
+    width: 50%;
+    margin: 0;
+}
+
+.banner-left h1 {
+    font-family: "Nunito", sans-serif;
+    font-size: 64px;
+    font-weight: 600;
+    color: #13131A;
+    line-height: 72px;
+    margin-bottom: 24px;
+}
+
+.banner-left p {
+    color: #525252;
+    line-height: 24px;
+    font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+.banner-text {
+    width: 82%;
+    margin: 0 0 40px 0;
+}
+
+.dta {
+    margin-top: 40px;
+
+}
+
+.dta a {
+    background-color: #fa7783;
+    color: #eeeeee;
+    line-height: 26px;
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-size: 18px;
+    padding: 16px 32px;
+    border-radius: 100px;
+}
+
+.adu p {
+    font-family: "Nunito", sans-serif;
+    font-size: 25px;
+    font-weight: 500;
+    color: #151515;
+    line-height: 40px;
+}
+
+.span p {
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+    color: #525252;
+    line-height: 22px;
+    margin-top: 6px;
+}
+
+.span span {
+    font-family: "Nunito", sans-serif;
+    font-size: 14px;
+    color: #525252;
+    line-height: 22px;
+}
+
+img.sm {
+    position: absolute;
+    left: 36%;
+    bottom: -15%;
+}
+
+img.Portal {
+    position: absolute;
+    top: 96%;
+    right: 9%;
+}
+
+img.Portal1 {
+    position: absolute;
+    right: 13%;
+}
+
+img.Portal2 {
+    position: absolute;
+    right: 44%;
+    top: 40%;
+}
+
+.detail {
+    padding: 80px 0;
+}
+
+.about-us {
+    margin-top: 45px;
+}
+
+.top-text {
+    padding-right: 40px;
+    column-gap: 68px;
+}
+
+.left-text {
+    width: 50.08%;
+}
+
+
+.right-text {
+    width: 44.16%;
+}
+
+.left-text h2 {
+    font-family: "Inter", sans-serif;
+    font-size: 48px;
+    color: #151b23;
+    line-height: 56px;
+}
+
+
+.right-text p {
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-size: 16px;
+    color: #525252;
+    line-height: 24px;
+    margin-bottom: 40px;
+}
+
+a.see {
+    color: #6D8E71;
+    padding: 16px 32px;
+    border-radius: 100px;
+    border: 1px solid #6D8E71;
+}
+
+.navigation {
+    padding: 80px 0;
+}
+
+.navigation h1 {
+    font-family: "Inter", sans-serif;
+    font-size: 64px;
+    color: #13131a;
+    line-height: 72px;
+    font-weight: 600;
+    text-transform: capitalize;
+    text-align: center;
+    margin-bottom: 48px;
+}
+
+.Path {
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 50px;
+}
+
+.box {
+    padding: 24px;
+    border-radius: 20px;
+    border: 1px solid #a3a3a3;
+    width: 32%;
+    text-align: center;
+}
+
+.box h3 {
+    font-family: "Inter", sans-serif;
+    font-size: 20px;
+    color: #0d062d;
+    line-height: 28px;
+}
+
+.box p {
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-size: 16px;
+    color: #81818b;
+    line-height: 24px;
+    margin-top: 20px;
+}
+
+.shadow {
+    box-shadow: 10px 10px 15px #dedee1;
+    border: none;
+}
+
+.explore {
+    text-align: center;
+}
+
+.faq {
+    gap: 48px;
+    display: flex;
+    padding: 80px 0;
+}
+
+.left-content {
+    width: 47.5%;
+}
+
+.toggle {
+    width: 48.62%;
+}
+
+.left-bottom-text {
+    margin-top: 38px;
+}
+
+.left-bottom-text h2 {
+    font-family: "Inter", sans-serif;
+    font-size: 48px;
+    color: #13131A;
+    line-height: 56px;
+}
+
+.left-bottom-text p {
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-size: 16px;
+    color: #525252;
+    line-height: 24px;
+    margin-top: 24px;
+    margin-bottom: 48px;
+}
+
+/* Toggle css */
+
+.accordion {
+    max-width: 600px;
+    margin: auto;
+}
+
+details {
+    background: #fff;
+    /* border: 1px solid #ccc; */
+    border-bottom: 1px solid #A3A3A3;
+    /* border-radius: 8px; */
+    /* margin-bottom: 10px; */
+    padding: 0;
+    overflow: hidden;
+    position: relative;
+}
+
+summary {
+    list-style: none;
+    cursor: pointer;
+    padding: 40px 32px;
+    font-size: 24px;
+    font-weight: 600;
+    line-height: 32px;
+    color: #000000;
+    font-family: "Inter", sans-serif;
+    position: relative;
+}
+
+summary::marker {
+    display: none;
+}
+
+/* Numbering using counters */
+.accordion {
+    counter-reset: section;
+}
+
+summary::before {
+    counter-increment: section;
+    content: counter(section) ". ";
+    margin-right: 5px;
+    color: #333;
+}
+
+/* Icon positioning */
+summary::after {
+    content: "+";
+    position: absolute;
+    right: 20px;
+    font-size: 20px;
+    transition: transform 0.3s ease;
+}
+
+details[open] summary::after {
+    content: "−";
+    transform: rotate(0deg);
+}
+
+.content {
+    padding: 10px 20px 20px;
+    border-top: 1px solid #eee;
+    font-size: 0.95em;
+    color: #333;
+}
+
+.content p {
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-size: 16px;
+    color: #525252;
+    line-height: 24px;
+}
+
+.journey {
+    padding: 80px 0;
+}
+
+.left-heading {
+    width: 50.8%;
+}
+
+.right-para {
+    width: 41.77%;
+}
+
+.left-heading h3 {
+    font-size: 48px;
+    font-weight: 600;
+    line-height: 56px;
+    color: #151b23;
+    font-family: "Inter", sans-serif;
+}
+
+.right-para p {
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-size: 16px;
+    color: #9C9C9C;
+    line-height: 24px;
+}
+
+/* Testimonial css */
+
+.testimoinal-text {
+    display: flex;
+    justify-content: space-between;
+}
+
+.testimonial-container {
+    max-width: 900px;
+    margin: 50px auto;
+    position: relative;
+    overflow: hidden;
+}
+
+.slider-wrapper {
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+}
+
+.slides {
+    min-width: 100%;
+    box-sizing: border-box;
+    background-color: #fafafa;
+    border-radius: 20px;
+    padding: 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.image img {
+    width: 277px;
+    height: 302px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.quotes {
+    text-align: end;
+}
+
+.slides p {
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+    color: #525252;
+    margin: 0 0 10px;
+}
+
+.slides strong {
+    font-family: 'Inter', sans-serif;
+    font-weight: 600;
+    font-size: 18px;
+    color: #202020;
+}
+
+.slides span {
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-weight: 400;
+    font-size: 14px;
+    color: #808080;
+}
+
+.nav-buttons {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.nav-buttons button {
+    padding: 10px 20px;
+    margin: 0 10px;
+    background-color: #202020;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.nav-buttons button:hover {
+    background-color: #333;
+}
+
+
+.Empower {
+    padding: 50px 0 44px 0;
+}
+
+.bg {
+    background-color: #E0ECE2;
+    border-radius: 50px;
+    display: flex;
+    padding: 0 55px 0 50px;
+}
+
+.path16 {
+    position: absolute;
+    top: 800%;
+}
+
+.group34 {
+    position: absolute;
+    top: 713%;
+    left: 72%;
+}
+
+.frame {
+    z-index: 10;
+    margin-bottom: -4px;
+}
+
+.bg h2 {
+    font-size: 48px;
+    font-weight: 600;
+    line-height: 67px;
+    color: #13131a;
+    font-family: "Inter", sans-serif;
+}
+
+.bg p {
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-size: 16px;
+    color: #525252;
+    line-height: 24px;
+    margin: 20px 0;
+}
+
+.email {
+    padding: 8px 12px 8px 16px;
+    background-color: #fdfdfd;
+    width: 64%;
+    border-radius: 50px;
+    margin: 0;
+    font-size: 16px;
+    line-height: 24px;
+    color: #78828a;
+    font-family: "Inter", sans-serif;
+    letter-spacing: 0.09px;
+}
+
+.email a {
+    margin-left: 134px;
+    font-size: 14px;
+    line-height: 22px;
+    color: #fff;
+    font-family: "Inter", sans-serif;
+    font-weight: 500;
+    background-color: #6D8E71;
+    padding: 8px 16px;
+    border-radius: 50px;
+}
+
+.footer {
+    padding: 128px 0 146px 0;
+}
+
+.columns {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid #0D062D66;
+}
+
+.column1 {
+    width: 25.58%;
+}
+
+.column1 p {
+    margin-top: 16px;
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    color: #0D062D;
+}
+
+.column2 {
+    width: 9%;
+}
+
+.column2 ul {
+    padding: 0 0 10px 0;
+}
+
+.column2 ul li {
+    margin-top: 16px;
+}
+
+
+.column2 ul li {
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 0%;
+    vertical-align: middle;
+
+}
+
+.column3 {
+    width: 17.42%;
+}
+
+.column3 ul li,
+span {
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    margin-top: 15px;
+}
+
+.column3 ul li span {
+    margin-left: 15px;
+}
+
+.column4 {
+    width: 21.25%;
+}
+
+.column4 ul {
+    gap: 16px;
+    margin-top: 16px;
+}
+
+strong {
+    font-family: "Inter", sans-serif;
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 26px;
+    vertical-align: middle;
+    color: #0D062D;
+}
+
+.footer-text {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 21px;
+}
+
+.right {
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    color: #0D062D;
+}
+
+.terms {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.terms p {
+    font-family: "Inter", sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 160%;
+    letter-spacing: 0%;
+    color: #919595;
+}
